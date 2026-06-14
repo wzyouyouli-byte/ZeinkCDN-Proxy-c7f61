@@ -11,8 +11,8 @@
   force = true
 
 [[redirects]]
-  from = "/gemini"
-  to = "https://generativelanguage.googleapis.com/"
+  from = "/gemini/*"
+  to = "https://generativelanguage.googleapis.com/:splat"
   status = 200
   force = true
 
